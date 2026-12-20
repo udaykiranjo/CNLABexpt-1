@@ -1,0 +1,26 @@
+IMPORTANT NETWORKING COMMANDS AND THEIR USES
+
+1. ipconfig
+   Purpose: Displays basic IP configuration.
+
+2. ipconfig /all
+   Purpose: Displays detailed network adapter configuration, MAC address,
+   DHCP and DNS information.
+
+3. ping 127.0.0.1
+   Purpose: Tests the local TCP/IP stack.
+
+4. ping 192.168.1.1
+   Purpose: Tests connectivity to the default gateway.
+
+5. ping 8.8.8.8
+   Purpose: Tests connectivity to an external IP address.
+
+6. nslookup google.com
+   Purpose: Tests DNS name resolution.
+
+7. tracert google.com
+   Purpose: Displays the route taken to reach a destination.
+
+8. getmac
+   Purpose: Displays MAC addresses of network interfaces.
